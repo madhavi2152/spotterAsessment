@@ -1,0 +1,47 @@
+# ---- OS / Editor ----
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.log
+.~w*
+.env
+.env.*
+!.env.example
+
+# ---- Python / Django ----
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# virtualenvs
+.venv/
+backend/.venv/
+
+# Django runtime
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+backend/cache/
+
+# ---- Node / React ----
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ---- Assessment reference artifacts (keep repo slim) ----
+# These are not needed to run the app in production.
+/new-full-stack-dev-assessment.docx
+/.~w-full-stack-dev-assessment.docx
+/fmcsa-hos-395-drivers-guide-to-hos-2022-04-28-0-1-.pdf
+/fmsca-image.png
+/blank-paper-log.png
+
+
